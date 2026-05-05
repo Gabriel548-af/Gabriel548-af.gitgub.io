@@ -1,0 +1,153 @@
+body {
+    background-image: url('img/fondo.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column; /* Esto es lo que falta */
+    align-items: center;    /* Centra el contenedor horizontalmente */
+    margin: 0;
+    padding: 20px;
+}
+.contenedor-principal {
+    background-color: rgba(255, 255, 255, 0.9); /* Fondo blanco semitransparente */
+    width: 80%;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.definiciones {
+    display: flex; /* Esto pone las cajas una al lado de la otra */
+    gap: 15px;
+    margin-top: 20px;
+    border: 2px solid black;
+    padding: 20px;
+}
+.caja {
+    flex: 1;
+    padding: 15px;
+    border-radius: 5px;
+    color: white;
+}
+.html { background-color: #e44d26; } /* Color naranja HTML */
+.css { background-color: #264de4; }  /* Color azul CSS */
+.js { background-color: #92f71e; color: black; } /* Color amarillo JS */
+.caja img {
+    width: 150px;           /* Ajusta el tamaño para que no sean gigantes */
+    height: auto;           /* Mantiene la proporción */
+    margin-top: 20px;       /* Separa la imagen del texto de arriba */
+}
+.caja {
+    display: flex;
+    max-width: 300px;
+    flex-direction: column; /* Alinea el título, texto e imagen uno debajo de otro */
+    align-items: center;    /* Centra todo horizontalmente */
+    text-align: center;     /* Centra el texto */
+    padding: 20px;          /* Da espacio para que nada toque los bordes */
+    border: 2px solid black;
+}
+.logo {
+    width: 150px;            /* Ajusta el tamaño a tu gusto */
+    height: 150px;           /* Debe ser igual al ancho */
+    border-radius: 50%;     /* Esto crea el círculo */
+    object-fit: cover;      /* Evita que la imagen se deforme */
+    
+    /* Para moverla a la esquina */
+    position: absolute;     
+    top: 20px;              /* Espacio desde arriba */
+    left: 20px;             /* Espacio desde la izquierda */
+}
+.texto-intro {
+    width: 90%;           /* Ocupa casi todo el ancho del cuadro blanco */
+    max-width: 800px;     /* No permite que se estire demasiado en pantallas grandes */
+    margin: 20px auto;    /* Centra el bloque de texto y da espacio arriba/abajo */
+    text-align: left;     /* Alinea el texto a la izquierda como en tu modelo */
+    line-height: 3.0;
+    font-size: 25px; /* O el tamaño que prefieras */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+.subtitulo-izquierdo {
+   text-align: left;
+    text-decoration: underline;
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto 15px auto; /* Más espacio arriba para que respire */
+    
+    /* Cambios de tamaño y grosor */
+    font-size: 29px;      /* Lo hace más grande */
+    font-weight: 800;     /* Lo pone en negrita bien marcada */
+    color: #000;
+    font-style: italic;
+}
+h1 {
+    font-size: 50px;           /* Lo hace bien grande */
+    color: #00b0f0;            /* El color azul celeste del modelo */
+    text-align: center;        /* Lo centra perfectamente */
+    font-weight: bold;         /* Lo pone en negrita */
+    margin-top: 20px;          /* Lo separa un poco del borde superior */
+    
+    /* Efecto de sombra suave para que resalte como en Word */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); 
+    
+    /* Si quieres que ocupe menos espacio a lo largo */
+    width: 100%;
+}
+.titulo-de-caja{
+font-size: 25px;
+text-decoration: underline;
+
+
+}
+/* El cuadro grande celeste */
+.seccion-analogia {
+    background-color: #d9eaf7; /* Celeste suave */
+    border: 2px solid #000;
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+    border: 2px solid #000;
+}
+
+/* Las cajas blancas internas */
+.caja-mini {
+    background-color: white;
+    border: 1px solid #000;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Las barras de colores de los títulos */
+.barra-roja { background-color: #c00000; color: white; padding: 5px; text-align: center; font-weight: bold; }
+.barra-azul { background-color: #0070c0; color: white; padding: 5px; text-align: center; font-weight: bold; }
+.barra-verde { background-color: #70ad47; color: white; padding: 5px; text-align: center; font-weight: bold; }
+
+/* El texto dentro de las cajas blancas */
+.texto-mini {
+    padding: 10px;
+    font-size: 13px;
+    text-align: left;
+}
+
+.texto-mini p {
+    margin: 5px 0;
+}
+p{
+font-size: 20px;
+
+}
+.casas img{
+ width: 700px;
+ border: 2px solid black;
+}
+.cuadro-resumen{
+border: 2px solid black;
+background-color: beige;
+
+
+}
